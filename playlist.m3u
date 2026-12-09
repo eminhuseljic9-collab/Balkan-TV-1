@@ -1,0 +1,8 @@
+#EXTM3U
+
+# Balkan TV
+# Legalni javno dostupni izvori
+
+# Balkan regionalna lista
+#EXTINF:-1 tvg-name="Balkan IPTV" group-title="Balkan",Balkan TV - Regionalni izvori
+https://iptv-org.github.io/iptv/regions/balkan.m3u
